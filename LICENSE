@@ -33,8 +33,17 @@ Scope note (素材说明 / Artwork scope)
   accounting state machine were re-implemented from scratch in Rust while preserving upstream
   display semantics and geometry.
 * Character artwork (assets/std/*.png, assets/micro/*.png, pet.ico, and any generated preview
-  renders in docs/images/) is original material created by the upstream project author
-  (Kimi-Quota-Pet) and is NOT covered by the MIT code license above. Redistribution or reuse of
-  the artwork is subject to the upstream author's terms; please confirm with the upstream author
-  before redistributing or repurposing it.
+  renders in docs/images/) was created by SymeZhao (https://github.com/SymeZhao/Kimi-Quota-Pet)
+  and is NOT covered by the MIT code license above. Copyright remains with SymeZhao.
+  Inclusion and execution in this project (including compiled binaries of this desktop pet)
+  has been explicitly authorized by SymeZhao (confirmed 2026-12-29) under these conditions:
+    1. Attribution to SymeZhao is retained.
+    2. Original artwork files are kept unmodified (byte-identical SHA-256 to upstream).
+    3. No standalone redistribution of the artwork itself (distributed only bundled with this
+       application or embedded in the application binary; releases ship the application
+       binary only, never standalone sprite/asset packs).
+    4. No claim of authorship of the artwork by this project's maintainer(s).
+  This permission is specific to this project's bundled use and does NOT grant third parties
+  permission to extract, reuse, or redistribute the artwork elsewhere. For other uses, please
+  obtain permission directly from SymeZhao.
 * hit.mp3 is taken from VK-1 (MIT license, credited above).

@@ -14,6 +14,8 @@ A little pixel-art-style girl holds a tablet showing your monthly quota; a ring 
   <img src="docs/images/micro.png" width="180" alt="Micro mode" />
 </p>
 
+<p><sub>Character artwork and pet.ico by <a href="https://github.com/SymeZhao/Kimi-Quota-Pet">SymeZhao</a> — used unmodified with explicit permission (not MIT).</sub></p>
+
 > Inspired by and compatible with the data format and artwork of [SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet), rebuilt from scratch in Rust to be faster, lighter, and self-contained.
 
 ## Highlights
@@ -102,8 +104,8 @@ Settings are stored in `settings.json` next to the executable (written atomicall
 | `poll_ms` | `10000` | Quota poll interval in ms (clamped to 2000–120000). |
 | `night` / `night_in` / `night_out` | `true` / `23` / `6` | Night worried-face window in local hours. |
 
-### Custom skins (external sprite overrides)
-To replace the built-in art without recompiling, place your own aligned `1024×1024` RGBA PNGs next to the `.exe`:
+### Local custom skins (for your own artwork)
+To replace the built-in art **locally on your machine** with your own artwork, place your own aligned `1024×1024` RGBA PNGs next to the `.exe` (local runtime override only, no rebuild needed; do not extract or redistribute the bundled upstream artwork separately):
 - Standard: `sprites/expression_11.png` (idle), `expression_22.png` (hurt), `expression_12.png` (worried), `expression_21.png` (offline).
 - Micro: `sprites_micro/` with the same four filenames.
 
@@ -139,4 +141,4 @@ cargo test
 ## License
 
 - **Rust source code**: MIT License — see [LICENSE](LICENSE). Upstream MIT notices are preserved.
-- **Character artwork (`assets/` PNGs, `pet.ico`) and `hit.mp3`**: Character artwork is original project material created by the upstream author and is **not covered by the MIT code license**; redistribution/reuse is subject to the upstream author's terms. `hit.mp3` is derived from VK-1 (MIT).
+- **Character artwork (`assets/` PNGs, `pet.ico`) and `hit.mp3`**: Character artwork and `pet.ico` were created by **SymeZhao** (Kimi-Quota-Pet), not by this repository's maintainer, and are **not covered by the MIT code license**. This project has obtained **explicit permission from SymeZhao** (confirmed 2026-12-29) to bundle them with this application under these conditions: (1) retain attribution to SymeZhao, (2) keep original artwork unmodified (SHA-256 identical to upstream files), (3) **no standalone redistribution** of the artwork (only distributed bundled with this application / embedded in its binary; releases ship the application binary only, never standalone sprite packs), and (4) no claim of authorship by this project's maintainer(s). Third parties who wish to use the artwork elsewhere must obtain their own permission from SymeZhao. `hit.mp3` is derived from VK-1 (MIT).

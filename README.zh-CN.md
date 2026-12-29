@@ -9,7 +9,7 @@
 - 双击 `启动Kimi额度宠物Rust.vbs` 静默启动，或直接双击 `kimi-quota-pet.exe`。
 - **单文件绿色免安装**：4 张 Standard 立绘、4 张 Micro 立绘、托盘图标、`hit.mp3` 音效全部内嵌进 exe，首次运行只在 exe 同目录释放 `hit.mp3`、`pet.ico`（供系统加载），配置写到同目录 `settings.json`。
 - **不需要 API Key**：直接读 Kimi Code OAuth 登录态（`~/.kimi-code/credentials/kimi-code.json`），调官方 `GET https://api.kimi.com/coding/v1/usages`；也可自动回退到 Kimi Code API Key（环境变量 `DSHPET_KIMI_CODE_KEY` 或同目录 `kimi_code_key.txt`）和 Kimi 桌面版 leveldb 登录态。
-- 角色立绘版权归原项目作者，不适用 MIT（与原项目约定一致，见 `LICENSE` 末尾素材说明）。
+- **立绘授权来源**：本项目的 8 张角色立绘（`assets/std/`、`assets/micro/` 对应上游 `sprites/`、`sprites_micro/`）及 `pet.ico` 作者为 **SymeZhao**（Kimi-Quota-Pet），已获其本人**明确授权随本桌宠应用捆绑使用**（双方沟通确认，2026-12-29）。授权条件：**保留署名、原图不改（SHA-256 与上游原文件一致）、不单独再分发素材、不声称立绘作者身份**。立绘不适用代码的 MIT 许可；第三方如需在其他场景使用，请自行向原作者 SymeZhao 获取授权（详见 `LICENSE` 末尾素材说明）。
 
 ## 交互说明
 
@@ -62,9 +62,9 @@
 cargo test
 ```
 
-## 自定义立绘与皮肤
+## 自定义立绘与皮肤（仅限本地换成自己的图）
 
-在 exe 同目录放置外部 PNG 即可覆盖内嵌素材（无需重编译）：
+如需使用你自己的立绘，可在 exe 同目录放置你自己的同名 PNG 覆盖内嵌素材（仅本机运行生效，无需重编译；请勿从本项目提取上游立绘单独分发）：
 
 - `sprites/expression_11.png`（常态）、`expression_22.png`（忍痛）、`expression_12.png`（担心）、`expression_21.png`（离线），建议 1024×1024 同姿态对齐。
 - Micro 模式对应 `sprites_micro/` 下同名四张。
@@ -89,5 +89,5 @@ cargo build --release
 ## 许可证与致谢
 
 - **Rust 源码**：MIT License（见 `LICENSE`，保留了上游 VK-1 与 Kimi-Quota-Pet 的版权声明）。
-- **角色立绘（`assets/` 内 PNG、`pet.ico`）与音效**：立绘为上游作者原创素材，**不适用代码 MIT 许可**，转载/二次分发请先向上游作者确认；`hit.mp3` 取自 VK-1（MIT）。
+- **角色立绘（`assets/` 内 PNG、`pet.ico`）与音效**：角色立绘与 `pet.ico` 作者为 **SymeZhao**（非本仓库维护者创作），**不适用代码 MIT 许可**；本仓库已获 SymeZhao 明确授权随本应用捆绑使用（条件：保留署名、原图不改、不单独再分发素材、不声称立绘作者）。这些素材只随应用本体捆绑分发，Release 只发布应用本体（exe 压缩包），不单独发布立绘素材包或切图包。第三方如需他用请直接向 SymeZhao 获取授权；`hit.mp3` 取自 VK-1（MIT）。
 - 上游参考：[SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet)、[VKmich16/VK-1](https://github.com/VKmich16/VK-1)。
