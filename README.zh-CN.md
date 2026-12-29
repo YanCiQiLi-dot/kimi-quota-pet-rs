@@ -9,7 +9,7 @@
 - 双击 `启动Kimi额度宠物Rust.vbs` 静默启动，或直接双击 `kimi-quota-pet.exe`。
 - **单文件绿色免安装**：4 张 Standard 立绘、4 张 Micro 立绘、托盘图标、`hit.mp3` 音效全部内嵌进 exe，首次运行只在 exe 同目录释放 `hit.mp3`、`pet.ico`（供系统加载），配置写到同目录 `settings.json`。
 - **不需要 API Key**：直接读 Kimi Code OAuth 登录态（`~/.kimi-code/credentials/kimi-code.json`），调官方 `GET https://api.kimi.com/coding/v1/usages`；也可自动回退到 Kimi Code API Key（环境变量 `DSHPET_KIMI_CODE_KEY` 或同目录 `kimi_code_key.txt`）和 Kimi 桌面版 leveldb 登录态。
-- **立绘授权来源**：本项目的 8 张角色立绘（`assets/std/`、`assets/micro/` 对应上游 `sprites/`、`sprites_micro/`）及 `pet.ico` 作者为 **SymeZhao**（Kimi-Quota-Pet），已获其本人**明确授权随本桌宠应用捆绑使用**（双方沟通确认，2026-12-29）。授权条件：**保留署名（立绘作者署名为 SymeZhao）、原图不改（SHA-256 与上游原文件一致）、不单独再分发素材、不声称本方是立绘作者**。立绘不适用代码的 MIT 许可；第三方如需在其他场景使用，请自行向原作者 SymeZhao 获取授权（详见 `LICENSE` 末尾素材说明）。
+- **立绘来源与许可**：本项目的 8 张立绘（`assets/std/`、`assets/micro/` 对应上游 `sprites/`、`sprites_micro/`）及 `pet.ico` 素材均取自上游仓库 [SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet)，已获上游授权随本应用捆绑使用（双方沟通确认，2026-12-29）。按约定条件执行：**保留署名（以标注来源仓库 `SymeZhao/Kimi-Quota-Pet` 及其链接的方式署名）、原图不改（SHA-256 与上游原文件一致）、不单独再分发素材、不声称任何一方是立绘作者（既不自称作者，也不断言第三方为作者，仅标注来源）**。立绘不适用代码的 MIT 许可，版权归上游对应权利人所有；第三方如需在其他场景使用，请向上游仓库权利人获取授权（详见 `LICENSE` 末尾素材说明）。
 
 ## 交互说明
 
@@ -89,5 +89,5 @@ cargo build --release
 ## 许可证与致谢
 
 - **Rust 源码**：MIT License（见 `LICENSE`，保留了上游 VK-1 与 Kimi-Quota-Pet 的版权声明）。
-- **角色立绘（`assets/` 内 PNG、`pet.ico`）与音效**：角色立绘与 `pet.ico` 作者为 **SymeZhao**（非本仓库维护者创作），**不适用代码 MIT 许可**；本仓库已获 SymeZhao 明确授权随本应用捆绑使用（条件：保留署名（署名为 SymeZhao）、原图不改、不单独再分发素材、不声称本方是立绘作者）。这些素材只随应用本体捆绑分发，Release 只发布应用本体（exe 压缩包），不单独发布立绘素材包或切图包。第三方如需他用请直接向 SymeZhao 获取授权；`hit.mp3` 取自 VK-1（MIT）。
+- **角色立绘（`assets/` 内 PNG、`pet.ico`）与音效**：立绘素材取自上游仓库 `SymeZhao/Kimi-Quota-Pet`，**不适用代码 MIT 许可**，版权归上游对应权利人所有；本仓库已获上游授权随本应用捆绑使用（条件：保留来源仓库署名、原图不改、不单独再分发素材、不声称任何一方是立绘作者）。这些素材只随应用本体捆绑分发，Release 只发布应用本体（exe 压缩包），不单独发布立绘素材包或切图包。第三方如需他用请向上游仓库权利人获取授权；`hit.mp3` 取自 VK-1（MIT）。
 - 上游参考：[SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet)、[VKmich16/VK-1](https://github.com/VKmich16/VK-1)。

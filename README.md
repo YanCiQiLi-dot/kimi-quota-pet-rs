@@ -14,7 +14,7 @@ A little pixel-art-style girl holds a tablet showing your monthly quota; a ring 
   <img src="docs/images/micro.png" width="180" alt="Micro mode" />
 </p>
 
-<p><sub>Character artwork and pet.ico by <a href="https://github.com/SymeZhao/Kimi-Quota-Pet">SymeZhao</a> — used unmodified with explicit permission (not MIT).</sub></p>
+<p><sub>Sprites and pet.ico sourced from <a href="https://github.com/SymeZhao/Kimi-Quota-Pet">SymeZhao/Kimi-Quota-Pet</a> — bundled unmodified with explicit upstream permission (not MIT).</sub></p>
 
 > Inspired by and compatible with the data format and artwork of [SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet), rebuilt from scratch in Rust to be faster, lighter, and self-contained.
 
@@ -141,4 +141,4 @@ cargo test
 ## License
 
 - **Rust source code**: MIT License — see [LICENSE](LICENSE). Upstream MIT notices are preserved.
-- **Character artwork (`assets/` PNGs, `pet.ico`) and `hit.mp3`**: Character artwork and `pet.ico` were created by **SymeZhao** (Kimi-Quota-Pet), not by this repository's maintainer, and are **not covered by the MIT code license**. This project has obtained **explicit permission from SymeZhao** (confirmed 2026-12-29) to bundle them with this application under these conditions: (1) retain attribution to SymeZhao, (2) keep original artwork unmodified (SHA-256 identical to upstream files), (3) **no standalone redistribution** of the artwork (only distributed bundled with this application / embedded in its binary; releases ship the application binary only, never standalone sprite packs), and (4) no claim of authorship by this project's maintainer(s). Third parties who wish to use the artwork elsewhere must obtain their own permission from SymeZhao. `hit.mp3` is derived from VK-1 (MIT).
+- **Character artwork (`assets/` PNGs, `pet.ico`) and `hit.mp3`**: The sprites and `pet.ico` come from the upstream repository [SymeZhao/Kimi-Quota-Pet](https://github.com/SymeZhao/Kimi-Quota-Pet) and are **not covered by the MIT code license** (copyright belongs to the upstream rights holder(s)). Bundled inclusion in this project was **explicitly authorized upstream** (confirmed 2026-12-29) under these conditions: (1) attribution via source-repository credit/link to `SymeZhao/Kimi-Quota-Pet`, (2) unmodified original files (SHA-256 identical to upstream), (3) **no standalone redistribution** of the artwork (only bundled with this application / embedded in its binary; releases ship the application binary only, never standalone sprite packs), and (4) **no assertion of who the artwork author is** — we neither claim authorship for ourselves nor assert that any specific third party is the author; we only cite the source repository. Third parties who wish to use these assets elsewhere must obtain permission from the upstream repository rights holder(s). `hit.mp3` is derived from VK-1 (MIT).
